@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="The official website of Master Churchy — spoken-word poet, motivational speaker and storyteller.">
+  <title>Master Churchy | Official Website</title>
+  <style>
+    :root{--bg:#080b18;--panel:#10172b;--gold:#e6bd62;--blue:#263f91;--text:#f5f3ed;--muted:#b9bfd0}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,24,.94);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.35rem;font-weight:800;letter-spacing:.04em}.brand span{color:var(--gold)}
+    .links{display:flex;gap:22px;align-items:center;font-size:.93rem;color:var(--muted)}
+    .links a:hover{color:var(--gold)} .menu{display:none;background:none;border:1px solid #ffffff44;color:white;padding:8px 12px;border-radius:8px}
+    .hero{min-height:610px;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 35%,#263f9166,transparent 42%),linear-gradient(125deg,#080b18 55%,#101b3b)}
+    .hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #e6bd6244;border-radius:50%;right:7%;top:20%;box-shadow:0 0 0 35px #e6bd6208,0 0 0 75px #e6bd6205}
+    .hero-content{position:relative;z-index:1;max-width:720px;padding:90px 0}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:bold}
+    h1{font-size:clamp(3rem,8vw,6rem);line-height:1.02;margin:16px 0;color:white}
+    h1 span{color:var(--gold)}.lead{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:620px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:12px 21px;border-radius:5px;font-weight:bold;border:1px solid var(--gold)}
+    .primary{background:var(--gold);color:#111522}.secondary{color:var(--gold)}
+    section{padding:82px 0}.section-label{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:bold}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:10px 0 22px}
+    .intro{max-width:760px;color:var(--muted);font-size:1.08rem}
+    .about-grid,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+    .panel{background:linear-gradient(145deg,#121b33,#0d1223);border:1px solid #ffffff16;border-radius:12px;padding:25px}
+    .panel h3{color:var(--gold);margin:0 0 9px;font-size:1.2rem}.panel p{color:var(--muted);margin:0}
+    .series{background:linear-gradient(120deg,#10172b,#111d43);border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}
+    .series-box{padding:36px;border:1px solid #e6bd6255;border-radius:14px;background:linear-gradient(120deg,#0b1020,#172858)}
+    .series-box h3{font-size:2rem;margin:5px 0;color:var(--gold)}
+    .quote{font-size:clamp(1.25rem,3vw,2rem);max-width:800px;font-weight:600;line-height:1.4}
+    .works .panel{min-height:180px}.contact{background:radial-gradient(ellipse at 80% 50%,#263f9144,transparent 50%),#0b1020}
+    footer{padding:25px 0;border-top:1px solid #ffffff18;color:var(--muted);font-size:.9rem}
+    .socials{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}.socials a{color:var(--gold);border-bottom:1px solid #e6bd6266;padding-bottom:3px}
+    @media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#080b18;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ffffff22}.links.open{display:flex}.menu{display:block}.about-grid,.cards{grid-template-columns:1fr}.hero{min-height:560px}.hero:after{right:-180px;top:35%}section{padding:65px 0}.series-box{padding:25px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">MASTER <span>CHURCHY</span></a>
+      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+      <div class="links">
+        <a href="#about">About</a><a href="#reason">Reason With Me</a><a href="#works">My Works</a><a href="#wealth">Wealth Mindset</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Words • Wisdom • Purpose</div>
+      <h1>MASTER<br><span>CHURCHY</span></h1>
+      <p class="lead">Spoken-word poet. Motivational speaker. Storyteller. Sharing words that inspire thought, build perspective and encourage purposeful living.</p>
+      <div class="actions"><a class="btn primary" href="#reason">Explore Reason With Me</a><a class="btn secondary" href="#about">Get to know me</a></div>
+    </div></div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-label">The person behind the words</div>
+      <h2>Welcome to my world.</h2>
+      <p class="intro">I am Master Churchy, a spoken-word poet, motivational speaker and storyteller. Through poetry, reflection, faith, humour and everyday lessons, I use words to encourage people to think deeply and see life from a wiser perspective.</p>
+      <div class="about-grid">
+        <article class="panel"><h3>Purpose</h3><p>To share meaningful ideas that encourage growth, wisdom and positive action.</p></article>
+        <article class="panel"><h3>Creativity</h3><p>Spoken word, storytelling and simple expressions that connect with everyday life.</p></article>
+        <article class="panel"><h3>Values</h3><p>Faith, resilience, learning, good character and purposeful living.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="series" id="reason">
+    <div class="wrap">
+      <div class="section-label">Signature spoken-word series</div>
+      <div class="series-box">
+        <div class="eyebrow">Think beyond the surface</div>
+        <h3>Reason With Me</h3>
+        <p class="quote">“Life gives us lessons every day. Sometimes, all we need is a moment to pause, think and reason.”</p>
+        <p class="intro">A spoken-word and reflection series exploring life, relationships, character, wisdom, growth and the lessons hidden in everyday experiences.</p>
+        <a class="btn secondary" href="#contact">Follow the series</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="wrap">
+      <div class="section-label">Explore the content</div><h2>Words with a message.</h2>
+      <div class="cards">
+        <article class="panel"><h3>Spoken Word</h3><p>Poems and performances about life, faith, resilience, relationships and personal growth.</p></article>
+        <article class="panel"><h3>Words of Wisdom</h3><p>Short reflections and practical lessons to help you pause, learn and think differently.</p></article>
+        <article class="panel"><h3>Storytelling & Satire</h3><p>Humour and relatable stories that entertain while carrying a thoughtful message.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="series" id="wealth">
+    <div class="wrap">
+      <div class="section-label">Learning • Growth • Opportunity</div><h2>The Wealth Mindset</h2>
+      <p class="intro">A learning-focused content series about financial awareness, discipline, leadership, networking, personal development and recognising opportunities. The goal is to encourage informed thinking—not promise quick wealth.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-label">Let's connect</div><h2>Have a message or an idea?</h2>
+      <p class="intro">For collaborations, speaking opportunities, creative projects and enquiries, connect with Master Churchy on social media.</p>
+      <div class="socials">
+        <a href="https://www.tiktok.com/@master_churchy" target="_blank" rel="noopener">TikTok @master_churchy</a>
+        <a href="https://www.instagram.com/master_churchy/" target="_blank" rel="noopener">Instagram @master_churchy</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Master Churchy. All rights reserved. <span style="color:#e6bd62">Words • Wisdom • Purpose</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
